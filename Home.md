@@ -2,7 +2,7 @@
 
 ***
 
-##Over Here You Will Find:##
+## Over Here You Will Find: ##
 
 * The Project Proposal & Group Assignments
 * The Timelines
