@@ -1,12 +1,8 @@
-#  Project Proposal
+#  Welcome to the Grade 12 Computer Science Summative Wiki Page!!!
 
 ***
 
-##The intention is to create a player vs player game that consists of a story mode and multiple characters##
+##Over Here You Will Find:##
 
-| Group Member | Language | Assignment |
-|:---:|:---:|:---|
-| A.B. | Python, Pygame | Create the gameplay, user-interface, and visuals for the game |
-| D.B. | HTML | Create the website for the game consisting of the main game page, "About Characters" page, "Storyline" page, etc. |
-| J.L. | Python, Pygame | Assist with the creation of gameplay, user interface, and visuals for the game |
-| T.A. | Python, Pygame | Create storyline for the game and create animations |
+* The Project Proposal & Group Assignments
+* The Timelines
