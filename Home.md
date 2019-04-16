@@ -5,4 +5,4 @@
 ## Over Here You Will Find: ##
 
 * The Project Proposal & Group Assignments
-* The Timelines
+* Group Log Books
