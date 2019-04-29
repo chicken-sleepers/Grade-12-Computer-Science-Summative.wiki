@@ -6,3 +6,4 @@
 
 * The Project Proposal & Group Assignments
 * Group Log Books
+* Story Outline
