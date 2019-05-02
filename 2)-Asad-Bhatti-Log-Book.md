@@ -9,6 +9,7 @@
 |:---:|:---:|
 | April 16, 2019 | Create Organization, Set up Project |
 | April 17, 2019 | Create and Upload Gantt Chart to Repository |
-| April 24, 2019 | Brainstorm and create a rough outline for game story line |
+| April 24, 2019 | Brainstorm and create a rough outline for game storyline |
 | April 29, 2019 | Found backgrounds and character sprites for game |
 | April 30, 2019 | Created base game and visuals for one character |
+| May 01, 2019 | Created additional visuals for one character and created projectile firing capabilities |
