@@ -15,3 +15,4 @@
 | May 01, 2019 | Created additional visuals for one character and created projectile firing capabilities |
 | May 02, 2019 | Created visual for one boss and boss automated movement |
 | May 06, 2019 | Created boss projectile firing capabilities |
+| May 07, 2019 | Configured boss projectile collision |
