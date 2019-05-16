@@ -17,3 +17,4 @@
 | May 06, 2019 | Created boss projectile firing capabilities |
 | May 07, 2019 | Configured boss projectile collision |
 | May 13, 2019 | Fixed collision issues, created health system and end game screen |
+| May 16, 2019 | Created health bar system and stage 1 background image |
