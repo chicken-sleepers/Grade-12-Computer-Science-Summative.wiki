@@ -19,3 +19,4 @@
 | May 13, 2019 | Fixed collision issues, created health system and end game screen |
 | May 16, 2019 | Created health bar system and stage 1 background image |
 | May 21, 2019 | Organized game folder files, Created stage 2,3 and corresponding images/bosses |
+| May 22, 2019 | Created Main Menu and Background |
