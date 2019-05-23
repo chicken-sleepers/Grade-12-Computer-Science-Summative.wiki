@@ -20,3 +20,4 @@
 | May 16, 2019 | Created health bar system and stage 1 background image |
 | May 21, 2019 | Organized game folder files, Created stage 2,3 and corresponding images/bosses |
 | May 22, 2019 | Created Main Menu and Background |
+| May 23, 2019 | Created Instruction Screen, nerfed egg projectile speeds |
