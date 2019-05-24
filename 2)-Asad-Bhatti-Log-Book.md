@@ -21,3 +21,4 @@
 | May 21, 2019 | Organized game folder files, Created stage 2,3 and corresponding images/bosses |
 | May 22, 2019 | Created Main Menu and Background |
 | May 23, 2019 | Created Instruction Screen, nerfed egg projectile speeds |
+| May 24, 2019 | Created World Message Screen |
