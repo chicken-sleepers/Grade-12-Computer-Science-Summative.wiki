@@ -24,3 +24,4 @@
 | May 24, 2019 | Created World Message Screen |
 | May 27, 2019 | Created a Website |
 | May 28, 2019 | Continued editing Website |
+| May 29, 2019 | Added Visuals to the website and started Storyline Section |
