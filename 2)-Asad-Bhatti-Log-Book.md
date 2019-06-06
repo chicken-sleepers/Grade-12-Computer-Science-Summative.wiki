@@ -27,3 +27,4 @@
 | May 29, 2019 | Added Visuals to the website and started Storyline Section |
 | June 03, 2019 | Activated website link and uploaded game to website |
 | June 04, 2019 | Completed Storyline section, added World Message section to website and fixed website pictures |
+| June 06, 2019 | Completed References section on website, minor adjustments |
